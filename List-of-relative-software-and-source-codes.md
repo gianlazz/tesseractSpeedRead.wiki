@@ -1,5 +1,6 @@
 Rapid Sequential Visual Presentation (RSVP)
 
+https://en.wikipedia.org/wiki/Rapid_serial_visual_presentation
 
 http://bit.ly/1fcEHQ3
 

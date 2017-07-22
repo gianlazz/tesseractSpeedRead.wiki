@@ -15,6 +15,10 @@ http://gnomersvp1.sourceforge.net
 http://www.squirt.io/install.html
 https://github.com/cameron/squirt
 
+OpenSpritz is now Glance
+https://github.com/Miserlou/Glance-Bookmarklet
+https://www.reddit.com/r/programming/comments/1ywm9u/openspritz_a_javascript_rapid_serial_visual/#bottom-comments
+
 
 
 # Commercial

@@ -6,3 +6,6 @@ https://freebiesbug.com/code-stuff/grade-js-library-generate-gradients-images/
 
 AniJS – A library for CSS animations
 http://anijs.github.io
+
+mojs – Motion graphics library
+http://mojs.io/

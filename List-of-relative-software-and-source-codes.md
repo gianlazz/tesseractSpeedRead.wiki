@@ -1,5 +1,7 @@
 Rapid Sequential Visual Presentation (RSVP)
 
+http://bit.ly/1fcEHQ3
+
 http://alternativeto.net/software/squirt/
 
 # Similar Apps

@@ -25,6 +25,10 @@ OpenSpritz is now Glance
 https://github.com/Miserlou/Glance-Bookmarklet
 https://www.reddit.com/r/programming/comments/1ywm9u/openspritz_a_javascript_rapid_serial_visual/#bottom-comments
 
+https://github.com/Miserlou/Glance
+
+MORE OPENSOURCE RSPV
+https://github.com/Miserlou/Glance#cousins
 
 
 # Commercial

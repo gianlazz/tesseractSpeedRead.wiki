@@ -4,6 +4,8 @@ http://bit.ly/1fcEHQ3
 
 http://alternativeto.net/software/squirt/
 
+https://www.reddit.com/r/programming/comments/1ywm9u/openspritz_a_javascript_rapid_serial_visual/#bottom-comments
+
 # Similar Apps
 balto speedreading
 https://play.google.com/store/apps/details?id=balto.wolf.speedreading.free&hl=en 

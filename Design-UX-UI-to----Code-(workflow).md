@@ -14,6 +14,9 @@ https://zeplin.io
 Mix colors in Design, then bring them to life in Code
 https://framer.com
 
+Open PSD & Sketch designs on Mac, Windows, and Linux with Avocode. Generate CSS, Swift & XML straight from layers and export images, colors, fonts, styles, sizes and measurements.
+https://avocode.com
+
 "Turn Ideas into Products Faster
 Design, present, and gather feedback all in one place with Figma."
 https://www.figma.com

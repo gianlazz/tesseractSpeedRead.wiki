@@ -1,6 +1,8 @@
 # UX UI Design Software
 Sketch
+https://www.sketchapp.com
 Adobe XD
+http://www.adobe.com/products/experience-design.html
 
 "Turn Ideas into Products Faster
 Design, present, and gather feedback all in one place with Figma."
